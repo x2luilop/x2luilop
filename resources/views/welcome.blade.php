@@ -132,7 +132,7 @@
 
                 @foreach ($experiences as $experience)
                     <article class="flex flex-col gap-3">
-                        <div class="flex items-center gap-4">
+                        <div class="flex items-start gap-4">
                             @isset($experience['logo'])
                                 <img
                                     src="{{ asset($experience['logo']) }}"
@@ -166,7 +166,7 @@
                 <h2 class="text-2xl font-light">Education</h2>
 
                 @foreach ($education as $degree)
-                    <article class="flex items-center gap-4">
+                    <article class="flex items-start gap-4">
                         @isset($degree['logo'])
                             <img
                                 src="{{ asset($degree['logo']) }}"
