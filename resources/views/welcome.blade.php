@@ -26,7 +26,13 @@
             'period' => 'January 2016 - Present',
             'location' => 'Tijuana, Baja California, Mexico',
             'logo' => 'images/companies/arkusnexus.jpeg',
-            'highlights' => [],
+            'highlights' => [
+                'Delivered software development services to Showing Suite, a web platform for real estate brokers.',
+                'Provided software development services to Revenue Masters for Revenue Cycle Management (RCM) solutions.',
+                'Provided ongoing software development services to Elevate Patient Financial Solutions® for Revenue Cycle Management (RCM) systems.',
+                'Coached participants in a PHP bootcamp, mentoring developers on core concepts and best practices.',
+                'Conducted technical interviews to evaluate and hire prospective PHP candidates.',
+            ],
         ],
         [
             'company' => 'Morzan Corporation',
