@@ -35,9 +35,13 @@
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/morzan_corporation.jpeg',
             'highlights' => [
-                'Web application development for Morzan and external clients.',
-                'Implementing new technologies.',
-                'Server & Network maintenance.',
+                "Migrated core product from .NET to PHP.",
+                "Replaced manual Dreamweaver pages with a database-backed newsletter site and admin console featuring automated text sanitization to prevent broken templates.",
+                "Built a real estate platform allowing users to list properties for rent or sale.",
+                "Built a socioeconomic study website with an admin console for managing candidate profiles, photos, and document uploads.",
+                "Built the Tijuana Innovadora event website to display shows, presentations, and news, with a journalist portal to view and export content.",
+                "Built a production-parity Vagrant/VirtualBox VM for local development and unit testing, catching deployment issues pre-release.",
+                "Managed hosting provider relations for server maintenance and billing.",
             ],
         ],
         [
