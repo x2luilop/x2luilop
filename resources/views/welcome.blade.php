@@ -5,6 +5,7 @@
             'title' => 'Senior Lead Software Engineer',
             'period' => 'June 2023 - Present',
             'location' => 'Tijuana, Baja California, Mexico',
+            'logo' => 'images/companies/elevatepfs.jpeg',
             'highlights' => [
                 'Built a high-volume X12 EDI parser (837I, 837P, 835) to convert healthcare claims into JSONL format, alongside a dedicated JSONL file importer.',
                 'Developed a centralized File Library for CMS and client pricing files and integrated its lookup logic into the Contract Modeling engine.',
@@ -24,6 +25,7 @@
             'title' => 'Senior Software Developer',
             'period' => 'January 2016 - Present',
             'location' => 'Tijuana, Baja California, Mexico',
+            'logo' => 'images/companies/arkusnexus.jpeg',
             'highlights' => [],
         ],
         [
@@ -31,6 +33,7 @@
             'title' => 'Software Developer',
             'period' => 'September 2010 - January 2016',
             'location' => 'Tijuana, Baja California, México',
+            'logo' => 'images/companies/morzan_corporation.jpeg',
             'highlights' => [
                 'Web application development for Morzan and external clients.',
                 'Implementing new technologies.',
@@ -42,6 +45,7 @@
             'title' => 'Customer Service Representative',
             'period' => 'November 2008 - September 2010',
             'location' => 'Tijuana, Baja California, México',
+            'logo' => 'images/companies/mi_technologies_inc.jpeg',
             'highlights' => [
                 "Customer service representative for inbound calls regarding sales, technical support, live chat and RMA's of UHP lamps for DLP televisions and parts for LCD and Plasma TV's.",
             ],
@@ -51,6 +55,7 @@
             'title' => 'Customer Service Representative',
             'period' => 'February 2008 - July 2008',
             'location' => 'Tijuana, Baja California, México',
+            'logo' => 'images/companies/telisimo.jpeg',
             'highlights' => [
                 'Customer service representative for inbound calls installing wireless devices and routers made by Belkin Incorporated.',
             ],
@@ -60,6 +65,7 @@
             'title' => 'Customer Service Representative',
             'period' => 'November 2005 - September 2007',
             'location' => 'Tijuana, Baja California, México',
+            'logo' => 'images/companies/telvista.jpeg',
             'highlights' => [
                 'Customer service representative for inbound calls activating cell phones, adding/removing service features, taking payments, offering technical support for the customers of Metro PCS.',
             ],
@@ -69,13 +75,17 @@
     $education = [
         [
             'school' => 'Universidad Tecnológica de Tijuana UTT',
-            'degree' => 'Ingeniería en Tecnologías de la Información y Comunicación, Computer Science',
+            'degree' => 'Ingeniería en Tecnologías de la Información y Comunicación',
+            'field' => 'Computer Science',
             'period' => '2011 - 2013',
+            'logo' => 'images/schools/utt.png',
         ],
         [
             'school' => 'Universidad Tecnológica de Tijuana',
-            'degree' => 'Técnico Superior Universitario en Tecnologías de la Información y Comunicación, Computer Science',
+            'degree' => 'Técnico Superior Universitario en Tecnologías de la Información y Comunicación',
+            'field' => 'Computer Science',
             'period' => '2008 - 2010',
+            'logo' => 'images/schools/utt.png',
         ],
     ];
 @endphp
@@ -93,107 +103,132 @@
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
     <body class="bg-white font-sans text-neutral-900 antialiased">
-        <div class="flex min-h-screen flex-col md:flex-row">
-            <aside class="bg-[#2b3d4a] px-8 py-10 text-white md:w-80 md:shrink-0 md:py-14">
-                <div class="flex flex-col gap-10 md:sticky md:top-14">
-                    <section class="flex flex-col gap-3">
-                        <h2 class="text-xl font-light">Contact</h2>
-                        <a href="https://www.linkedin.com/in/x2luilop" target="_blank" rel="noopener" class="text-sm hover:underline">
-                            www.linkedin.com/in/x2luilop
-                            <span class="block text-white/60">(LinkedIn)</span>
-                        </a>
-                        <a href="https://github.com/x2luilop" target="_blank" rel="noopener" class="text-sm hover:underline">
-                            github.com/x2luilop
-                            <span class="block text-white/60">(GitHub)</span>
-                        </a>
-                    </section>
+        <main class="mx-auto flex w-full max-w-3xl flex-col gap-12 px-8 py-10 md:py-14">
+            <header class="flex flex-col gap-6 sm:flex-row sm:items-center">
+                <img
+                    src="https://gravatar.com/avatar/6f90de6c366616dd0d51e5119f6acf7547499841c79f6f9f27bae107a5eed3de?s=256"
+                    alt="Luis Lopez"
+                    width="128"
+                    height="128"
+                    class="size-28 shrink-0 rounded-full object-cover md:size-32"
+                >
 
-                    <section class="flex flex-col gap-3">
-                        <h2 class="text-xl font-light">Top Skills</h2>
-                        <ul class="flex flex-col gap-2 text-sm">
-                            <li>Laravel</li>
-                            <li>EDI ANSI X12</li>
-                            <li>Claude Code</li>
-                        </ul>
-                    </section>
-
-                    <section class="flex flex-col gap-3">
-                        <h2 class="text-xl font-light">Languages</h2>
-                        <ul class="flex flex-col gap-2 text-sm">
-                            <li>Spanish <span class="text-white/60">(Native or Bilingual)</span></li>
-                            <li>English <span class="text-white/60">(Full Professional)</span></li>
-                        </ul>
-                    </section>
-
-                    <section class="flex flex-col gap-3">
-                        <h2 class="text-xl font-light">Certifications</h2>
-                        <ul class="flex flex-col gap-2 text-sm">
-                            <li>Zend Certified PHP Engineer</li>
-                            <li>NGINX Fundamentals: High Performance Servers from Scratch</li>
-                            <li>AWS Lambda and the Serverless Framework - Hands On Learning!</li>
-                        </ul>
-                    </section>
+                <div class="flex flex-col gap-2">
+                    <h1 class="text-4xl font-light md:text-5xl">Luis Lopez</h1>
+                    <p class="text-lg">Senior Lead Software Engineer at Elevate Patient Financial Solutions®</p>
+                    <p class="text-neutral-400">Tijuana, Baja California, Mexico</p>
                 </div>
-            </aside>
+            </header>
 
-            <main class="flex max-w-3xl flex-1 flex-col gap-12 px-8 py-10 md:px-12 md:py-14">
-                <header class="flex flex-col gap-6 sm:flex-row sm:items-center">
-                    <img
-                        src="https://gravatar.com/avatar/6f90de6c366616dd0d51e5119f6acf7547499841c79f6f9f27bae107a5eed3de?s=256"
-                        alt="Luis Lopez"
-                        width="128"
-                        height="128"
-                        class="size-28 shrink-0 rounded-full object-cover md:size-32"
-                    >
+            <section class="flex flex-col gap-4">
+                <h2 class="text-2xl font-light">Summary</h2>
+                <p class="text-lg leading-relaxed">
+                    I’m a father, husband and a developer; I’m always looking for ways to improve my code using best practices to make life easier for me, for the users and for my fellow developers.
+                </p>
+            </section>
 
-                    <div class="flex flex-col gap-2">
-                        <h1 class="text-4xl font-light md:text-5xl">Luis Lopez</h1>
-                        <p class="text-lg">Senior Lead Software Engineer at Elevate Patient Financial Solutions®</p>
-                        <p class="text-neutral-400">Tijuana, Baja California, Mexico</p>
-                    </div>
-                </header>
+            <section class="flex flex-col gap-8 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Experience</h2>
 
-                <section class="flex flex-col gap-4">
-                    <h2 class="text-2xl font-light">Summary</h2>
-                    <p class="text-lg leading-relaxed">
-                        I’m a father, husband and a developer; I’m always looking for ways to improve my code using best practices to make life easier for me, for the users and for my fellow developers.
-                    </p>
-                </section>
+                @foreach ($experiences as $experience)
+                    <article class="flex flex-col gap-3">
+                        <div class="flex items-center gap-4">
+                            @isset($experience['logo'])
+                                <img
+                                    src="{{ asset($experience['logo']) }}"
+                                    alt="{{ $experience['company'] }} logo"
+                                    width="80"
+                                    height="80"
+                                    class="size-20 shrink-0 rounded-lg border border-neutral-200 bg-white object-contain p-2"
+                                >
+                            @endisset
 
-                <section class="flex flex-col gap-8 border-t border-neutral-200 pt-10">
-                    <h2 class="text-2xl font-light">Experience</h2>
-
-                    @foreach ($experiences as $experience)
-                        <article class="flex flex-col gap-3">
                             <div>
                                 <h3 class="text-lg">{{ $experience['company'] }}</h3>
                                 <p>{{ $experience['title'] }}</p>
                                 <p class="text-sm">{{ $experience['period'] }}</p>
                                 <p class="text-sm text-neutral-400">{{ $experience['location'] }}</p>
                             </div>
+                        </div>
 
-                            @if ($experience['highlights'])
-                                <ul class="flex flex-col gap-3 text-sm leading-relaxed text-neutral-700">
-                                    @foreach ($experience['highlights'] as $highlight)
-                                        <li>{{ $highlight }}</li>
-                                    @endforeach
-                                </ul>
-                            @endif
-                        </article>
-                    @endforeach
-                </section>
+                        @if ($experience['highlights'])
+                            <ul class="flex flex-col gap-3 text-sm leading-relaxed text-neutral-700">
+                                @foreach ($experience['highlights'] as $highlight)
+                                    <li>{{ $highlight }}</li>
+                                @endforeach
+                            </ul>
+                        @endif
+                    </article>
+                @endforeach
+            </section>
 
-                <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
-                    <h2 class="text-2xl font-light">Education</h2>
+            <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Education</h2>
 
-                    @foreach ($education as $degree)
-                        <article class="flex flex-col gap-1">
+                @foreach ($education as $degree)
+                    <article class="flex items-center gap-4">
+                        @isset($degree['logo'])
+                            <img
+                                src="{{ asset($degree['logo']) }}"
+                                alt="{{ $degree['school'] }} logo"
+                                width="80"
+                                height="80"
+                                class="size-20 shrink-0 rounded-lg border border-neutral-200 bg-white object-contain p-2"
+                            >
+                        @endisset
+
+                        <div class="flex flex-col gap-1">
                             <h3 class="text-lg">{{ $degree['school'] }}</h3>
-                            <p class="text-sm leading-relaxed text-neutral-700">{{ $degree['degree'] }} · ({{ $degree['period'] }})</p>
-                        </article>
-                    @endforeach
-                </section>
-            </main>
-        </div>
+                            <div class="text-sm leading-relaxed text-neutral-700">
+                                <p>{{ $degree['degree'] }}</p>
+                                <p>{{ $degree['field'] }} · ({{ $degree['period'] }})</p>
+                            </div>
+                        </div>
+                    </article>
+                @endforeach
+            </section>
+
+            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Contact</h2>
+                <ul class="flex flex-col gap-3 text-sm">
+                    <li>
+                        <a href="https://www.linkedin.com/in/x2luilop" target="_blank" rel="noopener" class="hover:underline">
+                            www.linkedin.com/in/x2luilop <span class="text-neutral-400">(LinkedIn)</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://github.com/x2luilop" target="_blank" rel="noopener" class="hover:underline">
+                            github.com/x2luilop <span class="text-neutral-400">(GitHub)</span>
+                        </a>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Top Skills</h2>
+                <ul class="flex flex-col gap-2 text-sm">
+                    <li>Laravel</li>
+                    <li>EDI ANSI X12</li>
+                    <li>Claude Code</li>
+                </ul>
+            </section>
+
+            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Languages</h2>
+                <ul class="flex flex-col gap-2 text-sm">
+                    <li>Spanish <span class="text-neutral-400">(Native or Bilingual)</span></li>
+                    <li>English <span class="text-neutral-400">(Full Professional)</span></li>
+                </ul>
+            </section>
+
+            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Certifications</h2>
+                <ul class="flex flex-col gap-2 text-sm">
+                    <li>Zend Certified PHP Engineer</li>
+                    <li>NGINX Fundamentals: High Performance Servers from Scratch</li>
+                    <li>AWS Lambda and the Serverless Framework - Hands On Learning!</li>
+                </ul>
+            </section>
+        </main>
     </body>
 </html>
