@@ -36,11 +36,11 @@
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/arkusnexus.jpeg',
             'highlights' => [
-                'Delivered software development services to Showing Suite, a web platform for real estate brokers.',
-                'Provided software development services to Revenue Masters for Revenue Cycle Management (RCM) solutions.',
                 'Provided ongoing software development services to Elevate Patient Financial Solutions® for Revenue Cycle Management (RCM) systems.',
-                'Coached participants in a PHP bootcamp, mentoring developers on core concepts and best practices.',
+                'Provided software development services to Revenue Masters for RCM solutions.',
+                'Delivered software development services to Showing Suite, a web platform for real estate brokers.',
                 'Conducted technical interviews to evaluate and hire prospective PHP candidates.',
+                'Coached participants in a PHP bootcamp, mentoring developers on core concepts and best practices.',
             ],
         ],
         [
