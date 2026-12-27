@@ -165,8 +165,8 @@
                             @endisset
 
                             <div>
-                                <h3 class="text-lg">{{ $experience['company'] }}</h3>
-                                <p>{{ $experience['title'] }}</p>
+                                <h3 class="text-lg">{{ $experience['title'] }}</h3>
+                                <p>{{ $experience['company'] }}</p>
                                 <p class="text-sm">{{ $experience['period'] }}</p>
                                 <p class="text-sm text-neutral-400">{{ $experience['location'] }}</p>
                             </div>
