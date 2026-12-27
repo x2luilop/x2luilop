@@ -1,10 +1,19 @@
 @php
+    $header = [
+        'name' => 'Luis Lopez',
+        'username' => 'x2luilop',
+        'title' => 'Senior Lead Software Engineer',
+        'company' => 'Elevate Patient Financial Solutions®',
+        'location' => 'Tijuana, Baja California, México',
+        'avatar' => 'https://gravatar.com/avatar/6f90de6c366616dd0d51e5119f6acf7547499841c79f6f9f27bae107a5eed3de?s=256',
+    ];
+
     $experiences = [
         [
             'company' => 'Elevate Patient Financial Solutions®',
             'title' => 'Senior Lead Software Engineer',
             'period' => 'June 2023 - Present',
-            'location' => 'Tijuana, Baja California, Mexico',
+            'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/elevatepfs.jpeg',
             'highlights' => [
                 'Built a high-volume X12 EDI parser (837I, 837P, 835) to convert healthcare claims into JSONL format, alongside a dedicated JSONL file importer.',
@@ -24,7 +33,7 @@
             'company' => 'ArkusNexus',
             'title' => 'Senior Software Developer',
             'period' => 'January 2016 - Present',
-            'location' => 'Tijuana, Baja California, Mexico',
+            'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/arkusnexus.jpeg',
             'highlights' => [
                 'Delivered software development services to Showing Suite, a web platform for real estate brokers.',
@@ -57,7 +66,9 @@
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/mi_technologies_inc.jpeg',
             'highlights' => [
-                "Customer service representative for inbound calls regarding sales, technical support, live chat and RMA's of UHP lamps for DLP televisions and parts for LCD and Plasma TV's.",
+                'Handled inbound calls and live chats covering sales and technical troubleshooting for DLP TV lamps (UHP) and LCD/Plasma replacement parts.',
+                'Processed Return Merchandise Authorizations (RMAs) for lamps and TV replacement parts.',
+                'Wrote troubleshooting articles for DLP blogs to help customers resolve common issues.',
             ],
         ],
         [
@@ -104,9 +115,9 @@
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
-        <meta name="description" content="Luis Lopez (x2luilop) - Senior Lead Software Engineer based in Tijuana, Baja California, Mexico.">
+        <meta name="description" content="{{ $header['name'] }} ({{ $header['username'] }}) - {{ $header['title'] }} at {{ $header['company'] }}, based in {{ $header['location'] }}.">
 
-        <title>Luis Lopez · Senior Lead Software Engineer</title>
+        <title>{{ $header['name'] }} · {{ $header['title'] }}</title>
 
         @fonts
 
@@ -116,17 +127,17 @@
         <main class="mx-auto flex w-full max-w-3xl flex-col gap-12 px-8 py-10 md:py-14">
             <header class="flex flex-col gap-6 sm:flex-row sm:items-center">
                 <img
-                    src="https://gravatar.com/avatar/6f90de6c366616dd0d51e5119f6acf7547499841c79f6f9f27bae107a5eed3de?s=256"
-                    alt="Luis Lopez"
+                    src="{{ $header['avatar'] }}"
+                    alt="{{ $header['name'] }}"
                     width="128"
                     height="128"
                     class="size-28 shrink-0 rounded-full object-cover md:size-32"
                 >
 
                 <div class="flex flex-col gap-2">
-                    <h1 class="text-4xl font-light md:text-5xl">Luis Lopez</h1>
-                    <p class="text-lg">Senior Lead Software Engineer at Elevate Patient Financial Solutions®</p>
-                    <p class="text-neutral-400">Tijuana, Baja California, Mexico</p>
+                    <h1 class="text-4xl font-light md:text-5xl">{{ $header['name'] }}</h1>
+                    <p class="text-lg">{{ $header['title'] }} at {{ $header['company'] }}</p>
+                    <p class="text-neutral-400">{{ $header['location'] }}</p>
                 </div>
             </header>
 
