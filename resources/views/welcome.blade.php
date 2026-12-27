@@ -61,7 +61,7 @@
         ],
         [
             'company' => 'MI Technologies Internacional, S.A. de C.V.',
-            'title' => 'Customer Service Representative',
+            'title' => 'Sales & Technical Support Representative',
             'period' => 'November 2008 - September 2010',
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/mi_technologies_inc.jpeg',
@@ -73,7 +73,7 @@
         ],
         [
             'company' => 'Telisimo Internacional',
-            'title' => 'Customer Service Representative',
+            'title' => 'Technical Support Representative',
             'period' => 'February 2008 - July 2008',
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/telisimo.jpeg',
@@ -83,7 +83,7 @@
         ],
         [
             'company' => 'Telvista Inc.',
-            'title' => 'Customer Service Representative',
+            'title' => 'Customer Support Representative',
             'period' => 'November 2005 - September 2007',
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/telvista.jpeg',
