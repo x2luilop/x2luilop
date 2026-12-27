@@ -53,7 +53,7 @@
                 "Migrated core product from .NET to PHP.",
                 "Built the Tijuana Innovadora event website to display shows, presentations, and news, with a journalist portal to view and export content.",
                 "Built a socioeconomic study website with an admin console for managing candidate profiles, photos, and document uploads.",
-                "Built a real estate platform allowing users to list properties for rent or sale.",
+                "Built a real estate platform for posting properties for rent or sale, with paid listings through a Conekta (Mexican payment gateway) integration, search filters, photo galleries, and a map view.",
                 "Replaced manual Dreamweaver pages with a database-backed newsletter site and admin console featuring automated text sanitization to prevent broken templates.",
                 "Managed hosting provider relations for server maintenance and billing.",
                 "Built a production-parity Vagrant/VirtualBox VM for local development and unit testing, catching deployment issues pre-release.",
