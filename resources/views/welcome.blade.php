@@ -78,7 +78,7 @@
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/telisimo.jpeg',
             'highlights' => [
-                'Customer service representative for inbound calls installing wireless devices and routers made by Belkin Incorporated.',
+                'Troubleshot connectivity and setup issues for Belkin routers and USB Wi-Fi adapters over inbound support calls.',
             ],
         ],
         [
@@ -88,7 +88,7 @@
             'location' => 'Tijuana, Baja California, México',
             'logo' => 'images/companies/telvista.jpeg',
             'highlights' => [
-                'Customer service representative for inbound calls activating cell phones, adding/removing service features, taking payments, offering technical support for the customers of Metro PCS.',
+                'Provided inbound customer support for MetroPCS, handling phone activations, plan changes, payments, and technical troubleshooting.',
             ],
         ],
     ];
