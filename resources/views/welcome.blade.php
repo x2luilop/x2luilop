@@ -108,6 +108,44 @@
             'logo' => 'images/schools/utt.png',
         ],
     ];
+
+    $skillCategories = [
+        [
+            'name' => 'Engineering & Cloud',
+            'skills' => [
+                ['name' => 'Laravel', 'logo' => 'images/skills/laravel.svg'],
+                ['name' => 'PHP', 'logo' => 'images/skills/php.svg'],
+                ['name' => 'Python', 'logo' => 'images/skills/python.svg'],
+                ['name' => 'JavaScript', 'logo' => 'images/skills/javascript.svg'],
+                ['name' => 'jQuery', 'logo' => 'images/skills/jquery.svg'],
+                ['name' => 'Linux', 'logo' => 'images/skills/linux.svg'],
+                ['name' => 'AWS', 'logo' => 'images/skills/aws.svg'],
+                ['name' => 'DigitalOcean', 'logo' => 'images/skills/digitalocean.svg'],
+                ['name' => 'MySQL', 'logo' => 'images/skills/mysql.svg'],
+                ['name' => 'SQLite', 'logo' => 'images/skills/sqlite.svg'],
+                ['name' => 'Nginx', 'logo' => 'images/skills/nginx.svg'],
+                ['name' => 'Apache2', 'logo' => 'images/skills/apache2.svg'],
+            ],
+        ],
+        [
+            'name' => 'Healthcare / Data',
+            'skills' => [
+                ['name' => 'X12 EDI (837I, 837P, 835)'],
+                ['name' => 'JSONL'],
+            ],
+        ],
+        [
+            'name' => 'Delivery & Tooling',
+            'skills' => [
+                ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
+                ['name' => 'Docker', 'logo' => 'images/skills/docker.svg'],
+                ['name' => 'Vagrant', 'logo' => 'images/skills/vagrant.svg'],
+                ['name' => 'VirtualBox', 'logo' => 'images/skills/virtualbox.svg'],
+                ['name' => 'Jira', 'logo' => 'images/skills/jira.svg'],
+                ['name' => 'Confluence', 'logo' => 'images/skills/confluence.svg'],
+            ],
+        ],
+    ];
 @endphp
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
@@ -224,13 +262,32 @@
                 </ul>
             </section>
 
-            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
-                <h2 class="text-2xl font-light">Top Skills</h2>
-                <ul class="flex flex-col gap-2 text-sm">
-                    <li>Laravel</li>
-                    <li>EDI ANSI X12</li>
-                    <li>Claude Code</li>
-                </ul>
+            <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Skills</h2>
+
+                @foreach ($skillCategories as $category)
+                    <div class="flex flex-col gap-3">
+                        <h3 class="text-lg">{{ $category['name'] }}</h3>
+
+                        <ul class="grid grid-cols-2 gap-4 text-sm sm:grid-cols-3 md:grid-cols-4">
+                            @foreach ($category['skills'] as $skill)
+                                <li class="flex flex-col items-center justify-center gap-3 rounded-lg border border-neutral-200 bg-white p-4 text-center">
+                                    @isset($skill['logo'])
+                                        <img
+                                            src="{{ asset($skill['logo']) }}"
+                                            alt="{{ $skill['name'] }} logo"
+                                            width="48"
+                                            height="48"
+                                            class="size-12 object-contain"
+                                        >
+                                    @endisset
+
+                                    <span>{{ $skill['name'] }}</span>
+                                </li>
+                            @endforeach
+                        </ul>
+                    </div>
+                @endforeach
             </section>
 
             <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
