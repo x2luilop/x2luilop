@@ -111,37 +111,74 @@
 
     $skillCategories = [
         [
-            'name' => 'Engineering & Cloud',
+            'name' => 'Programming Languages',
             'skills' => [
-                ['name' => 'Laravel', 'logo' => 'images/skills/laravel.svg'],
                 ['name' => 'PHP', 'logo' => 'images/skills/php.svg'],
                 ['name' => 'Python', 'logo' => 'images/skills/python.svg'],
                 ['name' => 'JavaScript', 'logo' => 'images/skills/javascript.svg'],
+            ],
+        ],
+        [
+            'name' => 'Frameworks & Libraries',
+            'skills' => [
+                ['name' => 'Laravel', 'logo' => 'images/skills/laravel.svg'],
                 ['name' => 'jQuery', 'logo' => 'images/skills/jquery.svg'],
-                ['name' => 'Linux', 'logo' => 'images/skills/linux.svg'],
-                ['name' => 'AWS', 'logo' => 'images/skills/aws.svg'],
-                ['name' => 'DigitalOcean', 'logo' => 'images/skills/digitalocean.svg'],
+            ],
+        ],
+        [
+            'name' => 'Databases',
+            'skills' => [
                 ['name' => 'MySQL', 'logo' => 'images/skills/mysql.svg'],
                 ['name' => 'SQLite', 'logo' => 'images/skills/sqlite.svg'],
+            ],
+        ],
+        [
+            'name' => 'Cloud & Infrastructure',
+            'skills' => [
+                ['name' => 'AWS', 'logo' => 'images/skills/aws.svg'],
+                ['name' => 'DigitalOcean', 'logo' => 'images/skills/digitalocean.svg'],
+                ['name' => 'Linux', 'logo' => 'images/skills/linux.svg'],
+            ],
+        ],
+        [
+            'name' => 'Web Servers',
+            'skills' => [
                 ['name' => 'Nginx', 'logo' => 'images/skills/nginx.svg'],
                 ['name' => 'Apache2', 'logo' => 'images/skills/apache2.svg'],
+            ],
+        ],
+        [
+            'name' => 'Containers & Virtualization',
+            'skills' => [
+                ['name' => 'Docker', 'logo' => 'images/skills/docker.svg'],
+                ['name' => 'Vagrant', 'logo' => 'images/skills/vagrant.svg'],
+                ['name' => 'VirtualBox', 'logo' => 'images/skills/virtualbox.svg'],
             ],
         ],
         [
             'name' => 'Healthcare / Data',
             'skills' => [
                 ['name' => 'EDI X12 (837I, 837P, 835)', 'logo' => 'images/skills/x12.svg'],
-                ['name' => 'JSONL'],
+                ['name' => 'JSONL', 'logo' => 'images/skills/jsonl.svg'],
             ],
         ],
         [
-            'name' => 'Delivery & Tooling',
+            'name' => 'Editors',
+            'skills' => [
+                ['name' => 'Sublime Text', 'logo' => 'images/skills/sublime-text.svg'],
+                ['name' => 'Vim', 'logo' => 'images/skills/vim.svg'],
+            ],
+        ],
+        [
+            'name' => 'Developer Tools',
             'skills' => [
                 ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
                 ['name' => 'Git', 'logo' => 'images/skills/git.svg'],
-                ['name' => 'Docker', 'logo' => 'images/skills/docker.svg'],
-                ['name' => 'Vagrant', 'logo' => 'images/skills/vagrant.svg'],
-                ['name' => 'VirtualBox', 'logo' => 'images/skills/virtualbox.svg'],
+            ],
+        ],
+        [
+            'name' => 'Collaboration',
+            'skills' => [
                 ['name' => 'Jira', 'logo' => 'images/skills/jira.svg'],
                 ['name' => 'Confluence', 'logo' => 'images/skills/confluence.svg'],
             ],
@@ -268,18 +305,18 @@
 
                 @foreach ($skillCategories as $category)
                     <div class="flex flex-col gap-3">
-                        <h3 class="text-lg">{{ $category['name'] }}</h3>
+                        <h3 class="text-xs font-semibold tracking-wider text-neutral-500 uppercase">{{ $category['name'] }}</h3>
 
-                        <ul class="grid grid-cols-2 gap-4 text-sm sm:grid-cols-3 md:grid-cols-4">
+                        <ul class="flex flex-wrap gap-2.5 text-sm">
                             @foreach ($category['skills'] as $skill)
-                                <li class="flex flex-col items-center justify-center gap-3 rounded-lg border border-neutral-200 bg-white p-4 text-center">
+                                <li class="inline-flex items-center gap-2 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-neutral-800">
                                     @isset($skill['logo'])
                                         <img
                                             src="{{ asset($skill['logo']) }}"
-                                            alt="{{ $skill['name'] }} logo"
-                                            width="48"
-                                            height="48"
-                                            class="size-12 object-contain"
+                                            alt=""
+                                            width="16"
+                                            height="16"
+                                            class="size-4 shrink-0 object-contain"
                                         >
                                     @endisset
 
