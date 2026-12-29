@@ -108,6 +108,82 @@
             'logo' => 'images/schools/utt.png',
         ],
     ];
+
+    $skillCategories = [
+        [
+            'name' => 'Programming Languages',
+            'skills' => [
+                ['name' => 'PHP', 'logo' => 'images/skills/php.svg'],
+                ['name' => 'Python', 'logo' => 'images/skills/python.svg'],
+                ['name' => 'JavaScript', 'logo' => 'images/skills/javascript.svg'],
+            ],
+        ],
+        [
+            'name' => 'Frameworks & Libraries',
+            'skills' => [
+                ['name' => 'Laravel', 'logo' => 'images/skills/laravel.svg'],
+                ['name' => 'jQuery', 'logo' => 'images/skills/jquery.svg'],
+            ],
+        ],
+        [
+            'name' => 'Databases',
+            'skills' => [
+                ['name' => 'MySQL', 'logo' => 'images/skills/mysql.svg'],
+                ['name' => 'SQLite', 'logo' => 'images/skills/sqlite.svg'],
+            ],
+        ],
+        [
+            'name' => 'Cloud & Infrastructure',
+            'skills' => [
+                ['name' => 'AWS', 'logo' => 'images/skills/aws.svg'],
+                ['name' => 'DigitalOcean', 'logo' => 'images/skills/digitalocean.svg'],
+                ['name' => 'Linux', 'logo' => 'images/skills/linux.svg'],
+            ],
+        ],
+        [
+            'name' => 'Web Servers',
+            'skills' => [
+                ['name' => 'Nginx', 'logo' => 'images/skills/nginx.svg'],
+                ['name' => 'Apache2', 'logo' => 'images/skills/apache2.svg'],
+            ],
+        ],
+        [
+            'name' => 'Containers & Virtualization',
+            'skills' => [
+                ['name' => 'Docker', 'logo' => 'images/skills/docker.svg'],
+                ['name' => 'Vagrant', 'logo' => 'images/skills/vagrant.svg'],
+                ['name' => 'VirtualBox', 'logo' => 'images/skills/virtualbox.svg'],
+            ],
+        ],
+        [
+            'name' => 'Healthcare / Data',
+            'skills' => [
+                ['name' => 'EDI X12 (837I, 837P, 835)', 'logo' => 'images/skills/x12.svg'],
+                ['name' => 'JSONL', 'logo' => 'images/skills/jsonl.svg'],
+            ],
+        ],
+        [
+            'name' => 'Editors',
+            'skills' => [
+                ['name' => 'Sublime Text', 'logo' => 'images/skills/sublime-text.svg'],
+                ['name' => 'Vim', 'logo' => 'images/skills/vim.svg'],
+            ],
+        ],
+        [
+            'name' => 'Developer Tools',
+            'skills' => [
+                ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
+                ['name' => 'Git', 'logo' => 'images/skills/git.svg'],
+            ],
+        ],
+        [
+            'name' => 'Collaboration',
+            'skills' => [
+                ['name' => 'Jira', 'logo' => 'images/skills/jira.svg'],
+                ['name' => 'Confluence', 'logo' => 'images/skills/confluence.svg'],
+            ],
+        ],
+    ];
 @endphp
 <!DOCTYPE html>
 <html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
@@ -224,13 +300,32 @@
                 </ul>
             </section>
 
-            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
-                <h2 class="text-2xl font-light">Top Skills</h2>
-                <ul class="flex flex-col gap-2 text-sm">
-                    <li>Laravel</li>
-                    <li>EDI ANSI X12</li>
-                    <li>Claude Code</li>
-                </ul>
+            <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
+                <h2 class="text-2xl font-light">Skills</h2>
+
+                @foreach ($skillCategories as $category)
+                    <div class="flex flex-col gap-3">
+                        <h3 class="text-xs font-semibold tracking-wider text-neutral-500 uppercase">{{ $category['name'] }}</h3>
+
+                        <ul class="flex flex-wrap gap-2.5 text-sm">
+                            @foreach ($category['skills'] as $skill)
+                                <li class="inline-flex items-center gap-2 rounded-full border border-neutral-300 bg-white px-4 py-1.5 text-neutral-800">
+                                    @isset($skill['logo'])
+                                        <img
+                                            src="{{ asset($skill['logo']) }}"
+                                            alt=""
+                                            width="16"
+                                            height="16"
+                                            class="size-4 shrink-0 object-contain"
+                                        >
+                                    @endisset
+
+                                    <span>{{ $skill['name'] }}</span>
+                                </li>
+                            @endforeach
+                        </ul>
+                    </div>
+                @endforeach
             </section>
 
             <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
