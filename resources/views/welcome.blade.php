@@ -130,7 +130,7 @@
         [
             'name' => 'Healthcare / Data',
             'skills' => [
-                ['name' => 'X12 EDI (837I, 837P, 835)'],
+                ['name' => 'EDI X12 (837I, 837P, 835)', 'logo' => 'images/skills/x12.svg'],
                 ['name' => 'JSONL'],
             ],
         ],
@@ -138,6 +138,7 @@
             'name' => 'Delivery & Tooling',
             'skills' => [
                 ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
+                ['name' => 'Git', 'logo' => 'images/skills/git.svg'],
                 ['name' => 'Docker', 'logo' => 'images/skills/docker.svg'],
                 ['name' => 'Vagrant', 'logo' => 'images/skills/vagrant.svg'],
                 ['name' => 'VirtualBox', 'logo' => 'images/skills/virtualbox.svg'],
