@@ -6,6 +6,20 @@
         'company' => 'Elevate Patient Financial Solutions®',
         'location' => 'Tijuana, Baja California, México',
         'avatar' => 'https://gravatar.com/avatar/6f90de6c366616dd0d51e5119f6acf7547499841c79f6f9f27bae107a5eed3de?s=256',
+        'profiles' => [
+            [
+                'network' => 'LinkedIn',
+                'url' => 'https://www.linkedin.com/in/x2luilop',
+                'label' => 'linkedin.com/in/x2luilop',
+                'logo' => 'images/social/linkedin.svg',
+            ],
+            [
+                'network' => 'GitHub',
+                'url' => 'https://github.com/x2luilop',
+                'label' => 'github.com/x2luilop',
+                'logo' => 'images/social/github.svg',
+            ],
+        ],
     ];
 
     $experiences = [
@@ -213,6 +227,28 @@
                     <h1 class="text-4xl font-light md:text-5xl">{{ $header['name'] }}</h1>
                     <p class="text-lg">{{ $header['title'] }} at {{ $header['company'] }}</p>
                     <p class="text-neutral-400">{{ $header['location'] }}</p>
+
+                    <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+                        @foreach ($header['profiles'] as $profile)
+                            <li>
+                                <a
+                                    href="{{ $profile['url'] }}"
+                                    target="_blank"
+                                    rel="noopener me"
+                                    class="inline-flex items-center gap-2 hover:underline"
+                                >
+                                    <img
+                                        src="{{ asset($profile['logo']) }}"
+                                        alt="{{ $profile['network'] }}"
+                                        width="20"
+                                        height="20"
+                                        class="size-5 shrink-0 object-contain"
+                                    >
+                                    <span>{{ $profile['label'] }}</span>
+                                </a>
+                            </li>
+                        @endforeach
+                    </ul>
                 </div>
             </header>
 
@@ -282,22 +318,6 @@
                         </div>
                     </article>
                 @endforeach
-            </section>
-
-            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
-                <h2 class="text-2xl font-light">Contact</h2>
-                <ul class="flex flex-col gap-3 text-sm">
-                    <li>
-                        <a href="https://www.linkedin.com/in/x2luilop" target="_blank" rel="noopener" class="hover:underline">
-                            www.linkedin.com/in/x2luilop <span class="text-neutral-400">(LinkedIn)</span>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/x2luilop" target="_blank" rel="noopener" class="hover:underline">
-                            github.com/x2luilop <span class="text-neutral-400">(GitHub)</span>
-                        </a>
-                    </li>
-                </ul>
             </section>
 
             <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
