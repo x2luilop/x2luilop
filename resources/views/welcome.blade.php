@@ -177,17 +177,14 @@
             ],
         ],
         [
-            'name' => 'Editors',
-            'skills' => [
-                ['name' => 'Sublime Text', 'logo' => 'images/skills/sublime-text.svg'],
-                ['name' => 'Vim', 'logo' => 'images/skills/vim.svg'],
-            ],
-        ],
-        [
-            'name' => 'Developer Tools',
+            'name' => 'AI and Developer Tools',
             'skills' => [
                 ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
+                ['name' => 'Google Gemini', 'logo' => 'images/skills/gemini.svg'],
+                ['name' => 'ChatGPT', 'logo' => 'images/skills/chatgpt.svg'],
                 ['name' => 'Git', 'logo' => 'images/skills/git.svg'],
+                ['name' => 'Sublime Text', 'logo' => 'images/skills/sublime-text.svg'],
+                ['name' => 'Vim', 'logo' => 'images/skills/vim.svg'],
             ],
         ],
         [
