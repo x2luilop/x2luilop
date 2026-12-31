@@ -10,7 +10,24 @@ test('the home page renders the resume view with its data', function () {
 
     $response->assertOk()
         ->assertViewIs('resume.index')
-        ->assertViewHasAll(['header', 'experiences', 'education', 'skills']);
+        ->assertViewHasAll(['header', 'experiences', 'education', 'skills', 'certifications']);
+});
+
+test('the resume shows each certification with its issuer, date, credential and logo', function () {
+    $response = $this->get(route('resume.index'));
+
+    foreach (app(Resume::class)->certifications() as $certification) {
+        $response->assertSeeInOrder([
+            $certification['name'],
+            $certification['issuing_organization'],
+            'Issued '.$certification['issue_date'],
+            'Credential ID '.$certification['credential_id'],
+        ])
+            ->assertSee('href="'.$certification['credential_url'].'"', escape: false)
+            ->assertSee('src="'.asset($certification['logo']).'"', escape: false);
+
+        expect(public_path($certification['logo']))->toBeFile();
+    }
 });
 
 test('the resume shows the header, sections and profile links', function () {
