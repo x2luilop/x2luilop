@@ -125,6 +125,17 @@
 
     $skillCategories = [
         [
+            'name' => 'AI and Developer Tools',
+            'skills' => [
+                ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
+                ['name' => 'Google Gemini', 'logo' => 'images/skills/gemini.svg'],
+                ['name' => 'ChatGPT', 'logo' => 'images/skills/chatgpt.svg'],
+                ['name' => 'Git', 'logo' => 'images/skills/git.svg'],
+                ['name' => 'Sublime Text', 'logo' => 'images/skills/sublime-text.svg'],
+                ['name' => 'Vim', 'logo' => 'images/skills/vim.svg'],
+            ],
+        ],
+        [
             'name' => 'Programming Languages',
             'skills' => [
                 ['name' => 'PHP', 'logo' => 'images/skills/php.svg'],
@@ -175,17 +186,6 @@
             'skills' => [
                 ['name' => 'EDI X12 (837I, 837P, 835)', 'logo' => 'images/skills/x12.svg'],
                 ['name' => 'JSONL', 'logo' => 'images/skills/jsonl.svg'],
-            ],
-        ],
-        [
-            'name' => 'AI and Developer Tools',
-            'skills' => [
-                ['name' => 'Claude Code', 'logo' => 'images/skills/claude-code.svg'],
-                ['name' => 'Google Gemini', 'logo' => 'images/skills/gemini.svg'],
-                ['name' => 'ChatGPT', 'logo' => 'images/skills/chatgpt.svg'],
-                ['name' => 'Git', 'logo' => 'images/skills/git.svg'],
-                ['name' => 'Sublime Text', 'logo' => 'images/skills/sublime-text.svg'],
-                ['name' => 'Vim', 'logo' => 'images/skills/vim.svg'],
             ],
         ],
         [
