@@ -7,7 +7,7 @@ class Resume
     /**
      * Get every resume section, keyed by the name the view expects.
      *
-     * @return array{header: array<string, mixed>, experiences: list<array<string, mixed>>, education: list<array<string, mixed>>, skills: list<array<string, mixed>>}
+     * @return array{header: array<string, mixed>, experiences: list<array<string, mixed>>, education: list<array<string, mixed>>, skills: list<array<string, mixed>>, certifications: list<array<string, string>>}
      */
     public function toArray(): array
     {
@@ -16,6 +16,7 @@ class Resume
             'experiences' => $this->experiences(),
             'education' => $this->education(),
             'skills' => $this->skills(),
+            'certifications' => $this->certifications(),
         ];
     }
 
@@ -245,6 +246,41 @@ class Resume
                     ['name' => 'Jira', 'logo' => 'images/skills/jira.svg'],
                     ['name' => 'Confluence', 'logo' => 'images/skills/confluence.svg'],
                 ],
+            ],
+        ];
+    }
+
+    /**
+     * Get the certification entries.
+     *
+     * @return list<array{name: string, issuing_organization: string, logo: string, issue_date: string, credential_id: string, credential_url: string}>
+     */
+    public function certifications(): array
+    {
+        return [
+            [
+                'name' => 'Zend Certified PHP Engineer',
+                'issuing_organization' => 'Perforce Zend',
+                'logo' => 'images/schools/perforce-zend.svg',
+                'issue_date' => 'Mar 2017',
+                'credential_id' => 'ZEND030027',
+                'credential_url' => 'http://www.zend.com/en/yellow-pages/ZEND030027',
+            ],
+            [
+                'name' => 'NGINX Fundamentals: High Performance Servers from Scratch',
+                'issuing_organization' => 'Udemy',
+                'logo' => 'images/schools/udemy.svg',
+                'issue_date' => 'Aug 2023',
+                'credential_id' => 'UC-ef84b60b-a17e-4e32-9ebc-3945571cefe5',
+                'credential_url' => 'https://www.udemy.com/certificate/UC-ef84b60b-a17e-4e32-9ebc-3945571cefe5/',
+            ],
+            [
+                'name' => 'AWS Lambda and the Serverless Framework - Hands On Learning!',
+                'issuing_organization' => 'Udemy',
+                'logo' => 'images/schools/udemy.svg',
+                'issue_date' => 'Aug 2024',
+                'credential_id' => 'UC-5a7743cb-718a-41da-9f67-b47858a3cfcf',
+                'credential_url' => 'https://www.udemy.com/certificate/UC-5a7743cb-718a-41da-9f67-b47858a3cfcf/',
             ],
         ];
     }

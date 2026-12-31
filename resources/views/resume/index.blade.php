@@ -159,13 +159,37 @@
                 </ul>
             </section>
 
-            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
+            <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
                 <h2 class="text-2xl font-light">Certifications</h2>
-                <ul class="flex flex-col gap-2 text-sm">
-                    <li>Zend Certified PHP Engineer</li>
-                    <li>NGINX Fundamentals: High Performance Servers from Scratch</li>
-                    <li>AWS Lambda and the Serverless Framework - Hands On Learning!</li>
-                </ul>
+
+                @foreach ($certifications as $certification)
+                    <article class="flex items-start gap-4 break-inside-avoid">
+                        <img
+                            src="{{ asset($certification['logo']) }}"
+                            alt="{{ $certification['issuing_organization'] }} logo"
+                            width="80"
+                            height="80"
+                            class="size-20 shrink-0 rounded-lg border border-neutral-200 bg-white object-contain p-2"
+                        >
+
+                        <div class="flex flex-col gap-1">
+                            <h3 class="text-lg">{{ $certification['name'] }}</h3>
+                            <p>{{ $certification['issuing_organization'] }}</p>
+                            <div class="text-sm leading-relaxed text-neutral-700">
+                                <p>Issued {{ $certification['issue_date'] }}</p>
+                                <p class="break-all text-neutral-400">Credential ID {{ $certification['credential_id'] }}</p>
+                            </div>
+                            <a
+                                href="{{ $certification['credential_url'] }}"
+                                target="_blank"
+                                rel="noopener"
+                                class="self-start text-sm font-medium hover:underline"
+                            >
+                                Show credential
+                            </a>
+                        </div>
+                    </article>
+                @endforeach
             </section>
         </main>
 
