@@ -109,3 +109,14 @@ test('the PDF rate limit resets after a minute', function () {
 
     $this->get(route('resume.pdf'))->assertOk();
 });
+
+test('the resume page links favicons that exist in the public folder', function () {
+    $response = $this->get(route('resume.index'));
+
+    foreach (['favicon.ico', 'favicon.svg', 'apple-touch-icon.png'] as $icon) {
+        $response->assertSee('href="'.asset($icon).'"', escape: false);
+
+        expect(public_path($icon))->toBeFile()
+            ->and(filesize(public_path($icon)))->toBeGreaterThan(0);
+    }
+});
