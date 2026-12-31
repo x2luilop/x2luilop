@@ -1,5 +1,10 @@
 <?php
 
+use App\Services\Resume;
+use Spatie\LaravelPdf\Enums\Format;
+use Spatie\LaravelPdf\Facades\Pdf;
+use Spatie\LaravelPdf\PdfBuilder;
+
 test('the home page renders the resume view with its data', function () {
     $response = $this->get(route('resume.index'));
 
@@ -43,4 +48,28 @@ test('the resume lists every experience and skill category', function () {
         'Frameworks &amp; Libraries',
         'Collaboration',
     ], escape: false);
+});
+
+test('the resume page links to the PDF', function () {
+    $response = $this->get(route('resume.index'));
+
+    $response->assertSee('href="'.route('resume.pdf').'"', escape: false)
+        ->assertSee('Download PDF');
+});
+
+test('the PDF renders the resume inline on letter paper with page margins', function () {
+    Pdf::fake();
+
+    $response = $this->get(route('resume.pdf'));
+
+    $response->assertOk();
+
+    Pdf::assertRespondedWithPdf(function (PdfBuilder $pdf) {
+        return $pdf->viewName === 'resume.index'
+            && $pdf->isInline()
+            && $pdf->downloadName === 'luis-lopez-resume.pdf'
+            && $pdf->format === Format::Letter->value
+            && $pdf->margins === ['top' => 12.0, 'right' => 0.0, 'bottom' => 12.0, 'left' => 0.0, 'unit' => 'mm']
+            && $pdf->viewData === app(Resume::class)->toArray();
+    });
 });
