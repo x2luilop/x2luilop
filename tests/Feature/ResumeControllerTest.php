@@ -67,7 +67,7 @@ test('the PDF renders the resume inline on letter paper with page margins', func
     Pdf::assertRespondedWithPdf(function (PdfBuilder $pdf) {
         return $pdf->viewName === 'resume.index'
             && $pdf->isInline()
-            && $pdf->downloadName === 'luis-lopez-resume.pdf'
+            && $pdf->downloadName === 'Luis-Lopez-Senior-Lead-Software-Engineer-Resume.pdf'
             && $pdf->format === Format::Letter->value
             && $pdf->margins === ['top' => 12.0, 'right' => 0.0, 'bottom' => 12.0, 'left' => 0.0, 'unit' => 'mm']
             && $pdf->viewData === app(Resume::class)->toArray();
