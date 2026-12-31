@@ -28,7 +28,7 @@ class ResumeController extends Controller
         return pdf('resume.index', $resume->toArray())
             ->format(Format::Letter)
             ->margins(top: 12, bottom: 12, unit: Unit::Millimeter)
-            ->inline('luis-lopez-resume.pdf')
+            ->inline('Luis-Lopez-Senior-Lead-Software-Engineer-Resume.pdf')
             ->cache();
     }
 }
