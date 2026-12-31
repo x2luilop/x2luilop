@@ -5,7 +5,7 @@ test('the home page renders the resume view with its data', function () {
 
     $response->assertOk()
         ->assertViewIs('resume.index')
-        ->assertViewHasAll(['header', 'experiences', 'education', 'skillCategories']);
+        ->assertViewHasAll(['header', 'experiences', 'education', 'skills']);
 });
 
 test('the resume shows the header, sections and profile links', function () {
