@@ -73,3 +73,39 @@ test('the PDF renders the resume inline on letter paper with page margins', func
             && $pdf->viewData === app(Resume::class)->toArray();
     });
 });
+
+test('the PDF allows ten requests per minute from one IP and then refuses with 429', function () {
+    Pdf::fake();
+
+    foreach (range(1, 10) as $attempt) {
+        $this->get(route('resume.pdf'))->assertOk();
+    }
+
+    $this->get(route('resume.pdf'))
+        ->assertTooManyRequests()
+        ->assertHeader('Retry-After');
+});
+
+test('the PDF rate limit is counted separately for each IP', function () {
+    Pdf::fake();
+
+    foreach (range(1, 10) as $attempt) {
+        $this->get(route('resume.pdf'))->assertOk();
+    }
+
+    $this->withServerVariables(['REMOTE_ADDR' => '203.0.113.7'])
+        ->get(route('resume.pdf'))
+        ->assertOk();
+});
+
+test('the PDF rate limit resets after a minute', function () {
+    Pdf::fake();
+
+    foreach (range(1, 10) as $attempt) {
+        $this->get(route('resume.pdf'))->assertOk();
+    }
+
+    $this->travel(61)->seconds();
+
+    $this->get(route('resume.pdf'))->assertOk();
+});
