@@ -122,7 +122,7 @@
             <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
                 <h2 class="text-2xl font-light">Skills</h2>
 
-                @foreach ($skillCategories as $category)
+                @foreach ($skills as $category)
                     <div class="flex flex-col gap-3">
                         <h3 class="text-xs font-semibold tracking-wider text-neutral-500 uppercase">{{ $category['name'] }}</h3>
 
