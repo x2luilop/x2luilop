@@ -136,6 +136,7 @@
             'name' => 'Frameworks & Libraries',
             'skills' => [
                 ['name' => 'Laravel', 'logo' => 'images/skills/laravel.svg'],
+                ['name' => 'Zend Framework 1', 'logo' => 'images/skills/zend-framework.svg'],
                 ['name' => 'jQuery', 'logo' => 'images/skills/jquery.svg'],
             ],
         ],
