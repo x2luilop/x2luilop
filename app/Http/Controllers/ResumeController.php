@@ -21,13 +21,14 @@ class ResumeController extends Controller
     }
 
     /**
-     * Render the resume landing page as a PDF shown in the browser.
+     * Render the resume landing page as a PDF shown in the browser, reusing a cached copy when the page hasn't changed.
      */
     public function pdf(Resume $resume): PdfBuilder
     {
         return pdf('resume.index', $resume->toArray())
             ->format(Format::Letter)
             ->margins(top: 12, bottom: 12, unit: Unit::Millimeter)
-            ->inline('luis-lopez-resume.pdf');
+            ->inline('luis-lopez-resume.pdf')
+            ->cache();
     }
 }
