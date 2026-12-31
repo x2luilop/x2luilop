@@ -17,7 +17,7 @@
     </head>
     <body class="bg-white font-sans text-neutral-900 antialiased">
         <main class="mx-auto flex w-full max-w-3xl flex-col gap-12 px-8 py-10 md:py-14">
-            <header class="flex flex-col gap-6 sm:flex-row sm:items-center">
+            <header class="flex flex-col gap-6 sm:flex-row sm:items-start">
                 <img
                     src="{{ $header['avatar'] }}"
                     alt="{{ $header['name'] }}"
@@ -30,6 +30,7 @@
                     <h1 class="text-4xl font-light md:text-5xl">{{ $header['name'] }}</h1>
                     <p class="text-lg">{{ $header['title'] }} at {{ $header['company'] }}</p>
                     <p class="text-neutral-400">{{ $header['location'] }}</p>
+                    <p class="text-sm">English (Fluent) · Spanish (Native)</p>
 
                     <ul class="flex flex-wrap gap-x-5 gap-y-2 text-sm">
                         @foreach ($header['profiles'] as $profile)
@@ -58,7 +59,7 @@
             <section class="flex flex-col gap-4">
                 <h2 class="text-2xl font-light">Summary</h2>
                 <p class="text-lg leading-relaxed">
-                    I’m a father, husband and a developer; I’m always looking for ways to improve my code using best practices to make life easier for me, for the users and for my fellow developers.
+                    I’m a father, husband and a developer; I’m always looking for ways to improve my code using best practices to make life easier for me, for the users and for my fellow developers. I’m bilingual, fluent in English and native in Spanish, with years of experience working with US-based teams.
                 </p>
             </section>
 
@@ -149,14 +150,6 @@
                         </ul>
                     </div>
                 @endforeach
-            </section>
-
-            <section class="flex flex-col gap-4 border-t border-neutral-200 pt-10">
-                <h2 class="text-2xl font-light">Languages</h2>
-                <ul class="flex flex-col gap-2 text-sm">
-                    <li>Spanish <span class="text-neutral-400">(Native or Bilingual)</span></li>
-                    <li>English <span class="text-neutral-400">(Full Professional)</span></li>
-                </ul>
             </section>
 
             <section class="flex flex-col gap-6 border-t border-neutral-200 pt-10">
