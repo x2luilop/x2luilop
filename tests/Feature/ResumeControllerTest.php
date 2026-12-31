@@ -36,13 +36,14 @@ test('the resume shows the header, sections and profile links', function () {
     $response->assertSeeInOrder([
         'Luis Lopez',
         'Senior Lead Software Engineer',
+        'English (Fluent)',
+        'Spanish (Native)',
         'linkedin.com/in/x2luilop',
         'github.com/x2luilop',
         'Summary',
         'Experience',
         'Education',
         'Skills',
-        'Languages',
         'Certifications',
     ]);
 });
